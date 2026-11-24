@@ -62,6 +62,15 @@ should be delt with on the muskrat's local space. And although there are multipl
 the object's personal space, and can be adjusted based on direction and rotation for moving forward and backwards. Although there are other ways to do this, like adjusting Vector3.forward
 since that also works on the world space, but this was just what had worked for me.
 
+### W9
+https://docs.google.com/drawings/d/1KdSMfisJHSOCmnhWZA1Yf9HYNbidoKUdF6Uc06t3BdI/edit
+
+Done during class:
+- Added a basic background and collidable ground, as well as basic kickable objects
+- Worked mainly on the player class, to get movement, jumping, and general stability
+- Implemented basic timer
+- Added a basic animation setup for my player character, needs improvement
+
 
 ## Open-Source Assets
 ### W1
