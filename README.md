@@ -71,6 +71,17 @@ Done during class:
 - Implemented basic timer
 - Added a basic animation setup for my player character, needs improvement
 
+### W10
+https://docs.google.com/document/d/1RMvFJ3vF1U_6E2B319fsPTbUVjm-BF2NW3zVoHywrJA/edit?tab=t.0 
+
+Done during class:
+- Created the vfx basic animation prefabd
+- Ensured objects are destroyed when colliding with aother object
+- Improved player collisions, by enhancing the dimensions to feel more realistic
+- Implemented the "Activate" method for the GameOverUI within GameOverDialogue
+- Implemented a FinalScore system that accumulates all score enums and multiplications, adding them all together, and then sending them to GameOverUI script
+- The GameOverUI is fully implemented and working
+
 
 ## Open-Source Assets
 ### W1
